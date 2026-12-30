@@ -1,0 +1,18 @@
+bundle:
+  name: retail_sales_cicd
+
+workspace:
+  profile: FREE
+
+include:
+  - resources/*.yml
+
+sync:
+  include:
+    - data/**
+    - src/**
+
+targets:
+  dev:
+    default: true
+    mode: development
